@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Élément racine -->
+    <xs:element name="reseauSocial">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="utilisateurs">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="utilisateur" type="utilisateurType" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Définition du type utilisateur -->
+    <xs:complexType name="utilisateurType">
+        <xs:sequence>
+            <xs:element name="nom" type="xs:string"/>
+            <xs:element name="email" type="xs:string"/>
+            <xs:element name="posts" minOccurs="0">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="post" type="postType" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+    </xs:complexType>
+
+    <!-- Définition du type post -->
+    <xs:complexType name="postType">
+        <xs:sequence>
+            <xs:element name="contenu" type="xs:string"/>
+            <xs:element name="likes" type="xs:nonNegativeInteger"/>
+            <xs:element name="commentaires" minOccurs="0">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="commentaire" type="commentaireType" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+        <xs:attribute name="date" type="xs:date" use="required"/>
+    </xs:complexType>
+
+    <!-- Définition du type commentaire -->
+    <xs:complexType name="commentaireType">
+        <xs:sequence>
+            <xs:element name="auteur" type="xs:IDREF"/>
+            <xs:element name="texte" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+    </xs:complexType>
+
+</xs:schema>

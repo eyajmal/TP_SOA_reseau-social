@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reseauSocial xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="reseau_social.xsd">
+    <utilisateurs>
+        <utilisateur id="u1">
+            <nom>Eya Jmal</nom>
+            <email>eya.jmal@example.tn</email>
+            <posts>
+                <post id="p1" date="2025-10-07">
+                    <contenu>Bonjour tout le monde ! Voici mon premier post.</contenu>
+                    <likes>3</likes>
+                    <commentaires>
+                        <commentaire id="c1">
+                            <auteur>u2</auteur>
+                            <texte>Bravo Eya !</texte>
+                        </commentaire>
+                    </commentaires>
+                </post>
+                <post id="p2" date="2025-10-06">
+                    <contenu>J'ai appris Java aujourd'hui 🙂</contenu>
+                    <likes>2</likes>
+                </post>
+            </posts>
+        </utilisateur>
+
+        <utilisateur id="u2">
+            <nom>Ali Ben</nom>
+            <email>ali.ben@example.tn</email>
+            <posts>
+                <post id="p3" date="2025-09-30">
+                    <contenu>Bonnes vacances à tous !</contenu>
+                    <likes>10</likes>
+                    <commentaires>
+                        <commentaire id="c2">
+                            <auteur>u1</auteur>
+                            <texte>Merci Ali !</texte>
+                        </commentaire>
+                        <commentaire id="c3">
+                            <auteur>u3</auteur>
+                            <texte>Profite bien </texte>
+                        </commentaire>
+                    </commentaires>
+                </post>
+                <post id="p4" date="2025-09-28">
+                    <contenu>Qui veut rejoindre notre groupe de projets ?</contenu>
+                    <likes>1</likes>
+                </post>
+            </posts>
+        </utilisateur>
+
+        <utilisateur id="u3">
+            <nom>Salma K</nom>
+            <email>salma.k@example.tn</email>
+            <posts>
+                <post id="p5" date="2025-10-01">
+                    <contenu>Regardez ces photos du ciel étoilé ✨</contenu>
+                    <likes>7</likes>
+                </post>
+                <post id="p6" date="2025-09-25">
+                    <contenu>Je teste un nouvel algorithme de tri.</contenu>
+                    <likes>0</likes>
+                </post>
+            </posts>
+        </utilisateur>
+    </utilisateurs>
+</reseauSocial>
